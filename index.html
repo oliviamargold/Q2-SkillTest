@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Seatwork 2</title>
+    <link rel="stylesheet" href="style.css">
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <img src="https://files.orangeapps.ph/disk001/School_Files/1/school-66/school_profile/1724046763-1128.png" alt="Logo" width="50" height="50">
+    </a>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="enroll.html">Enroll Now!</a>
+        </li>    
+      </ul>
+      <form class="d-flex">
+        <input type="text" class="form-control" placeholder="Search">
+        <button type="button" class="btn btn-info text-white">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-3">
+<div class="container-header text-center">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fPjyNg5xFEOtT5wBIhcsb3H__yQMgGnnE6Y-yCOr6VzFjiJQctV9dWo&s=10" class="photo" alt="Logo;">
+  <h1 class="text-center"> OBMC Enrollment Form</h1>
+</div>
+  <p class="text-center">Fill out the form below to enroll for the upcoming school year</p>
+
+  <div class="row g-0 mt-3">
+    <div class="col-12 message p-4">
+      <h2 class="text-info">Student Information</h2>
+      <form>
+       
+        <div class="row g-0">
+          <div class="col-md">
+            <label class="form-label">First Name:</label>
+            <input type="text" class="form-control" placeholder="First Name">
+          </div>
+          <div class="col-md">
+            <label class="form-label">Last Name:</label>
+            <input type="text" class="form-control" placeholder="Last Name">
+          </div>
+        </div>
+
+        <div class="row g-0 mt-3">
+          <div class="col-md">
+            <label class="form-label">Birthdate:</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md">
+            <label class="form-label">Gender:</label>
+            <select class="form-select">
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </div>
+          <div class="col-md">
+            <label class="form-label">Grade Level</label>
+            <select class="form-select">
+              <option>Grade 7</option>
+              <option>Grade 8</option>
+              <option>Grade 9</option>
+              <option>Grade 10</option>
+              <option>Grade 11</option>
+              <option>Grade 12</option>
+            </select>
+          </div>
+        </div> 
+
+        <h2 class="text-info mt-3">Contact Details</h2>
+        <div class="row g-0">
+          <div class="col-md">
+            <label class="form-label">Email Address:</label>
+            <input type="email" class="form-control" placeholder="student@example.com">
+          </div>
+          <div class="col-md">
+            <label class="form-label">Contact Number:</label>
+            <input type="tel" class="form-control" placeholder="0912-345-6789">
+          </div>
+        </div>
+
+        <h2 class="text-info mt-3">Other Information</h2>
+        <fieldset id="learning-mode">
+          <legend>Mode of Learning</legend>
+          <label class="form-check-label">
+            <input type="radio" class="form-check-input" name="learning-mode" value="online"> Online
+          </label><br>
+          <label class="form-check-label">
+            <input type="radio" class="form-check-input" name="learning-mode" value="face-to-face"> Face-to-Face
+          </label>
+        </fieldset>
+
+        <div class="mt-2">
+          <label class="form-check-label">
+            <input type="checkbox" class="form-check-input" name="feature" value="laces"> I confirm that the information provided is true and complete.
+          </label>
+        </div>
+        <br>
+        <div class="text-center">
+          <button type="button" class="btn btn-info  text-white mt-3 text-uppercase ">Submit Enrollment</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
